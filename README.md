@@ -1,1 +1,1 @@
-# -ascii-art-web
+# ascii-art-web
